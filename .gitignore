@@ -1,0 +1,25 @@
+# Зависимости и сборка
+node_modules/
+dist/
+
+# QA-артефакты: профили Chrome, скриншоты, отчёты
+_qa/chrome-*/
+_qa/cp*/
+_qa/*.png
+_qa/report*.json
+_qa/report*.jsonl
+
+# Системные файлы
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Редакторы
+.vscode/
+.idea/
+*.swp
+
+# Локальные секреты и черновики
+.env
+.env.local
+*.log
